@@ -42,7 +42,7 @@ git clone https://github.com/ruodou233/improve-product-plan.git ~/.claude/skills
 
 ## 联系与反馈
 
-> 我在用[错误乱码](https://github.com/ruodou233#找到我)免费分享的「[产品方案助手](https://github.com/ruodou233/improve-product-plan)」。有建议、需要帮助，或者想定制新功能，都可以让 AI 帮你[反馈](https://github.com/ruodou233/improve-product-plan/issues/new)或提交 PR。
+由[错误乱码](https://github.com/ruodou233)维护，仓库：https://github.com/ruodou233/improve-product-plan。遇到问题或有改进建议，可以[提交 Issue](https://github.com/ruodou233/improve-product-plan/issues/new)或联系作者。
 
 <details>
 <summary>联系方式和更新设置</summary>
